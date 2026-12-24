@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T09:15:49",
+  "generated_at": "2026-12-24T16:26:59",
   "date": "2026-12-24",
-  "session_status": "intraday",
+  "session_status": "closed",
   "market": {
     "last_date": "2026-12-24",
     "sessions": 744,
@@ -676,7 +676,7 @@
       "tn_he_so_ban": 1.5529474149862237,
       "nn_he_so_mua": 1.4897098503330357,
       "nn_he_so_ban": 0.7278033190844416,
-      "thoa_thuan": 24110000000.0,
+      "thoa_thuan": 24111131200.0,
       "nguon_mua_ban": "cafef"
     },
     {
@@ -1797,7 +1797,7 @@
       "tn_he_so_ban": 1.2265260323756846,
       "nn_he_so_mua": 2.1436542818600235,
       "nn_he_so_ban": 4.066731180412329,
-      "thoa_thuan": 6740000000.0,
+      "thoa_thuan": 6744000000.0,
       "nguon_mua_ban": "cafef"
     },
     {
